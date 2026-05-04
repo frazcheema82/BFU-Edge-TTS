@@ -1,0 +1,6 @@
+{
+  "name": "BFU Edge TTS",
+  "description": "A completely free text-to-speech app using Microsoft Edge TTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
